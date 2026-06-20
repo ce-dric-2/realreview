@@ -1,0 +1,11 @@
+version: 1.0
+metadata:
+  template: RealReview Azure Deployment
+name: realreview
+services:
+  web:
+    project: .
+    language: js
+    host: appservice
+    docker:
+      path: ./Dockerfile
